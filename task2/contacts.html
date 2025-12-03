@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакты — Пекарня круассанов</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<nav>
+  <a href="index.html"><img src="assets/logo-small.png" alt="Логотип" style="vertical-align:middle"></a>
+  <a href="index.html">Главная</a> |
+  <a href="menu.html">Меню</a> |
+  <a href="gallery.html">Галерея</a> |
+  <a href="shop.html">Магазин</a> |
+  <a href="about.html">Кто мы</a> |
+  <a href="contacts.html"" class="current">Контакты</a>
+</nav>
+
+
+<h1>Контакты</h1>
+<h3>Форма 1: Личные контактные данные</h3>
+<form action="https://httpbin.org/get" method="get" target="_blank">
+  <label>Фамилия<input type="text" name="last_name" value="Гуськов"></label>
+  <label>Имя<input type="text" name="first_name" value="Георгий"></label>
+  <label>Группа<input type="text" name="group" value="ИКБО-00-00"></label>
+  <label>Телефон<input type="text" name="phone" value="+7(900)000-00-00"></label>
+  <label>E-mail<input type="text" name="email" value="example@mail.ru"></label>
+  <label>Дата отправки<input type="date" name="send_date" value="2025-12-03"></label>
+  <label>Пароль<input type="password" name="password" value="123"></label>
+  <input type="hidden" name="form" value="contacts">
+  <p><button class="btn" type="submit">Отправить</button></p>
+</form>
+
+<h3>Форма 2: Заказ/отзыв</h3>
+<form action="https://httpbin.org/get" method="get" target="_blank">
+  <label>Товар<input type="text" name="product" value="Классический круассан"></label>
+  <label>Количество<input type="number" name="qty" value="2" min="1"></label>
+  <div>Вариант начинки:
+     <label><input type="radio" name="filling" value="classic" checked>классика</label>
+     <label><input type="radio" name="filling" value="choco">шоколад</label>
+     <label><input type="radio" name="filling" value="cheese">сыр</label>
+  </div>
+  <label>Дата получения<input type="date" name="pickup_date" value="2025-12-03"></label>
+  <input type="hidden" name="page" value="contacts_order">
+  <p><button class="btn" type="submit">Отправить</button></p>
+</form>
+
+</body>
+</html>

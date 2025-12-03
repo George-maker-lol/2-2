@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Магазин — Пекарня круассанов</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<nav>
+  <a href="index.html"><img src="assets/logo-small.png" alt="Логотип" style="vertical-align:middle"></a>
+  <a href="index.html">Главная</a> |
+  <a href="menu.html">Меню</a> |
+  <a href="gallery.html">Галерея</a> |
+  <a href="shop.html"" class="current">Магазин</a> |
+  <a href="about.html">Кто мы</a> |
+  <a href="contacts.html">Контакты</a>
+</nav>
+
+
+<h1>Магазин</h1>
+<p>Круассаны на любой вкус.</p>
+<div id="shop-list" class="card-grid"></div>
+
+<hr>
+<h2 id="order">Форма заказа</h2>
+<form action="https://www.bing.com" method="get" target="_blank">
+  <label>Название товара (text)
+    <input type="text" name="productName" value="Классический" required>
+  </label>
+  <label>Количество (number)
+    <input type="number" name="qty" value="1" min="1" required>
+  </label>
+  <div>
+    <span>Размер (radio)</span><br>
+    <label><input type="radio" name="size" value="маленький" checked> маленький</label>
+    <label><input type="radio" name="size" value="средний"> средний</label>
+    <label><input type="radio" name="size" value="большой"> большой</label>
+  </div>
+  <input type="hidden" name="page" value="shop">
+  <p><button class="btn" type="submit">Отправить заказ</button></p>
+</form>
+
+</body>
+</html>
